@@ -1,11 +1,6 @@
 🌾 Millet IceCream Delight
 A modern, interactive e-commerce website for healthy millet-based ice cream with real-time customization, nutrition tracking, and secure payments.
 
-https://img.shields.io/badge/Millet-Healthy%2520IceCream-purple https://img.shields.io/badge/Backend-Flask-green https://img.shields.io/badge/Payment-Razorpay-blue https://img.shields.io/badge/Design-Responsive-orange
-
-🍦 Live Demo
-Visit Website • Video Demo
-
 ✨ Features
 🎯 Core Features
 50+ Millet Flavors: Unique ice cream flavors made from ragi, bajra, jowar, and other millets
