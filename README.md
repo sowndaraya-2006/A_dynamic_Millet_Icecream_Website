@@ -228,12 +228,6 @@ Test thoroughly
 
 Submit a pull request
 
-📞 Support
-Email: milleticecream@example.com
-
-Phone: +91 9361625529
-
-Address: 22/19, Sweet Street, IceCity, India
 
 📄 License
 This project is licensed under the MIT License - see the LICENSE file for details.
